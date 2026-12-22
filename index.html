@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B1120" />
+
+  <!-- SEO Principal -->
+  <title>César Chauca | Ingeniero de Sistemas · Desarrollador Full-Stack &amp; Ciberseguridad</title>
+  <meta
+    name="description"
+    content="Portafolio profesional de César Andrey Chauca Silva (César Chauca), Ingeniero de Sistemas, Desarrollador Full-Stack y especialista en Ciberseguridad en Nuevo Chimbote, Perú. Desarrollo web a medida, sistemas de gestión, POS SUNAT y plugins empresariales."
+  />
+  <meta name="author" content="César Andrey Chauca Silva" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Redes Sociales (Actualiza og:url y og:image con tu dominio final) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:site_name" content="César Chauca — Ingeniería de Software &amp; Ciberseguridad" />
+  <meta property="og:title" content="César Chauca | Ingeniero de Sistemas · Full-Stack &amp; Ciberseguridad" />
+  <meta
+    property="og:description"
+    content="Desarrollo de software a medida, sistemas de gestión, facturación SUNAT, plugins WordPress en PHP 8.x y seguridad web."
+  />
+  <meta property="og:url" content="https://cesarchauca.dev/" />
+  <meta property="og:image" content="https://cesarchauca.dev/assets/img/logo-3d-cesar-chauca.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="César Chauca | Ingeniero de Sistemas · Full-Stack &amp; Ciberseguridad" />
+  <meta
+    name="twitter:description"
+    content="Soluciones web a medida, sistemas empresariales y arquitecturas seguras listas para producción."
+  />
+  <meta name="twitter:image" content="https://cesarchauca.dev/assets/img/logo-3d-cesar-chauca.jpg" />
+
+  <!-- Favicon e Icono 3D Exclusivo de Marca -->
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-3d.png" />
+  <link rel="apple-touch-icon" href="assets/img/icono-3d-cc.jpg" />
+
+  <!-- Tipografías Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Hojas de Estilo Modulares -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+
+  <!-- Scripts Modulares (defer evita bloqueo de renderizado) -->
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+
+  <!-- SEO Técnico Avanzado: Datos Estructurados Schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://cesarchauca.dev/#person",
+        "name": "César Andrey Chauca Silva",
+        "alternateName": "César Chauca",
+        "jobTitle": "Ingeniero de Sistemas | Desarrollador Full-Stack & Ciberseguridad",
+        "url": "https://cesarchauca.dev/",
+        "email": "mailto:chaucacesar1@gmail.com",
+        "telephone": "+51923616591",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nuevo Chimbote",
+          "addressRegion": "Áncash",
+          "addressCountry": "PE"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Privada del Norte (UPN)"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/cesar-andrey-chauca-silva",
+          "https://github.com/CesarChauca",
+          "https://www.credly.com/users/cesar-andrey-chauca-silva"
+        ],
+        "knowsAbout": [
+          "Desarrollo Web Full-Stack",
+          "PHP 8",
+          "JavaScript ES6+",
+          "C# .NET Core",
+          "PostgreSQL",
+          "MySQL",
+          "SQL Server",
+          "Supabase",
+          "WordPress Plugins a Medida",
+          "Sistemas POS y Facturación Electrónica SUNAT",
+          "Diplomado de Alta Especialización en Ciberseguridad y Delitos Informáticos en la Administración Pública",
+          "Ciberseguridad y Ethical Hacking",
+          "Redes Cisco CCNA (Switching, Routing & Wireless)",
+          "Scrum Fundamentals Certified (SFC)"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://cesarchauca.dev/#service",
+        "name": "César Chauca — Desarrollo de Software & Ciberseguridad",
+        "url": "https://cesarchauca.dev/",
+        "telephone": "+51923616591",
+        "email": "chaucacesar1@gmail.com",
+        "areaServed": ["PE", "Worldwide"],
+        "founder": { "@id": "https://cesarchauca.dev/#person" },
+        "priceRange": "$$"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Luces Ambientales Animadas (GPU Accelerated, cero impacto en lectura) -->
+  <div class="bg-ambient" aria-hidden="true">
+    <span class="bg-ambient__orb bg-ambient__orb--cyan"></span>
+    <span class="bg-ambient__orb bg-ambient__orb--blue"></span>
+  </div>
+
+  <!-- Accesibilidad: Salto directo al contenido -->
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ======================================================================
+       1. NAVBAR FIJA
+       ====================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__brand" aria-label="César Chauca — Ir al inicio">
+        <span class="navbar__logo-mark" aria-hidden="true">
+          <img src="assets/img/icono-3d-cc.jpg" alt="" class="navbar__logo-img" width="38" height="38" />
+        </span>
+        <span>César Chauca</span>
+      </a>
+
+      <button
+        type="button"
+        class="navbar__toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <nav class="navbar__menu" id="nav-menu" aria-label="Navegación principal">
+        <ul class="navbar__links">
+          <li><a href="#inicio" class="navbar__link is-active">Inicio</a></li>
+          <li><a href="#proyectos" class="navbar__link">Proyectos</a></li>
+          <li><a href="#servicios" class="navbar__link">Servicios</a></li>
+          <li><a href="#proceso" class="navbar__link">Proceso</a></li>
+          <li><a href="#sobre-mi" class="navbar__link">Sobre mí</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary btn--sm">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- ====================================================================
+         2. HERO SECTION
+         ==================================================================== -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <!-- Barra Contextual Dinámica para tráfico desde pies de página (?ref=yucedent | sidecom | enroll) -->
+        <div id="ref-banner" class="ref-banner" role="region" aria-label="Bienvenida contextual de proyecto"></div>
+
+        <div class="hero__grid">
+        <div class="hero__content">
+          <div class="hero__availability hero-enter hero-enter--1">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Disponible para proyectos remotos · Nuevo Chimbote, Perú</span>
+          </div>
+
+          <p class="hero__role hero-enter hero-enter--2">
+            <span>Ingeniero de Sistemas | </span>
+            <span id="hero-typewriter" class="hero__typewriter">Desarrollador Full-Stack &amp; Ciberseguridad</span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <h1 class="hero__title hero-enter hero-enter--3">
+            Software a medida, sistemas de gestión y
+            <span class="hero__title-highlight">arquitecturas web seguras</span>.
+          </h1>
+
+          <p class="hero__subtitle hero-enter hero-enter--4">
+            Transformo procesos operativos complejos en plataformas rápidas, estables y fáciles de usar.
+            Desde sistemas clínicos y facturación electrónica hasta plugins empresariales y servidores protegidos en producción.
+          </p>
+
+          <div class="hero__actions hero-enter hero-enter--5">
+            <a href="#proyectos" class="btn btn--primary">
+              <span>Ver proyectos</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a href="#contacto" class="btn btn--secondary">
+              <span>Cotizar proyecto</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero__metrics hero-enter hero-enter--6">
+            <div>
+              <span class="hero__metric-value">Full-Stack</span>
+              <span class="hero__metric-label">Frontend, Backend &amp; Bases de Datos</span>
+            </div>
+            <div>
+              <span class="hero__metric-value">100%</span>
+              <span class="hero__metric-label">Código limpio, modular y mantenible</span>
+            </div>
+            <div>
+              <span class="hero__metric-value">SecOps</span>
+              <span class="hero__metric-label">Control de roles, hardening y respaldo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel Técnico Visual (CSS + SVG + Inclinación 3D Interactiva) -->
+        <aside class="hero__panel spotlight-card hero-enter hero-enter--panel" id="hero-tilt-panel" aria-label="Resumen técnico de ingeniería">
+          <div class="hero__panel-header">
+            <div class="window-dots" aria-hidden="true">
+              <span class="window-dot window-dot--red"></span>
+              <span class="window-dot window-dot--amber"></span>
+              <span class="window-dot window-dot--green"></span>
+            </div>
+            <span class="hero__panel-title">arquitectura-produccion.js</span>
+          </div>
+
+          <div class="hero__panel-body">
+            <pre class="code-card"><code><span class="code-comment">// Enfoque de ingeniería en cada entrega</span>
+<span class="code-kw">const</span> <span class="code-prop">ingeniero</span> = {
+  <span class="code-prop">marca</span>: <span class="code-str">'César Chauca'</span>,
+  <span class="code-prop">especialidad</span>: [<span class="code-str">'Full-Stack'</span>, <span class="code-str">'Ciberseguridad'</span>],
+  <span class="code-prop">datos</span>: [<span class="code-str">'PostgreSQL'</span>, <span class="code-str">'MySQL'</span>, <span class="code-str">'Supabase'</span>],
+  <span class="code-prop">garantia</span>: <span class="code-str">'Velocidad · Escalabilidad · Seguridad'</span>
+};<span class="code-cursor" aria-hidden="true">▋</span></code></pre>
+
+            <div class="arch-pillars">
+              <div class="arch-pillar">
+                <span class="arch-pillar__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="arch-pillar__title">Desarrollo a Medida</span>
+                  <span class="arch-pillar__meta">PHP 8.x · JS ES6+ · SQL</span>
+                </div>
+              </div>
+
+              <div class="arch-pillar">
+                <span class="arch-pillar__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="arch-pillar__title">Seguridad por Diseño</span>
+                  <span class="arch-pillar__meta">OWASP · RBAC · RLS</span>
+                </div>
+              </div>
+
+              <div class="arch-pillar">
+                <span class="arch-pillar__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="arch-pillar__title">Sistemas Críticos</span>
+                  <span class="arch-pillar__meta">ATS · Clínicas · POS</span>
+                </div>
+              </div>
+
+              <div class="arch-pillar">
+                <span class="arch-pillar__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="arch-pillar__title">Alto Rendimiento</span>
+                  <span class="arch-pillar__meta">Carga inmediata · VPS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. PROYECTOS DESTACADOS (Renderizados dinámicamente desde js/data.js)
+         ==================================================================== -->
+    <section id="proyectos" class="section section--alt">
+      <div class="container">
+        <div class="projects-toolbar reveal">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="section-eyebrow">Proyectos en Producción</span>
+            <h2 class="section-title">Soluciones construidas para operar en el mundo real</h2>
+            <p class="section-subtitle">
+              Explora la arquitectura, el reto operativo y los resultados detrás de cada sistema implementado.
+            </p>
+          </div>
+
+          <div
+            id="project-filters"
+            class="filter-group"
+            role="toolbar"
+            aria-label="Filtrar proyectos por categoría tecnológica"
+          ></div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <noscript>
+            <p>Activa JavaScript en tu navegador para explorar los casos de estudio interactivos.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. SERVICIOS
+         ==================================================================== -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Servicios Especializados</span>
+          <h2 class="section-title">Ingeniería enfocada en resultados de negocio</h2>
+          <p class="section-subtitle">
+            Acompaño a empresas, clínicas y comercios desde el análisis técnico hasta el despliegue seguro en servidor.
+          </p>
+        </div>
+
+        <div class="services-grid" data-stagger-group>
+          <!-- Servicio 1 -->
+          <article class="service-card spotlight-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Desarrollo Web a Medida</h3>
+            <p class="service-card__desc">
+              Diseño y desarrollo de aplicaciones web corporativas y plataformas SaaS de carga ultrarrápida, adaptadas con precisión al flujo de tu empresa.
+            </p>
+            <ul class="service-card__list">
+              <li>Arquitectura limpia sin código innecesario</li>
+              <li>Interfaces 100% responsive y accesibles</li>
+              <li>Bases de datos relacionales escalables (PostgreSQL / MySQL)</li>
+            </ul>
+          </article>
+
+          <!-- Servicio 2 -->
+          <article class="service-card spotlight-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Sistemas de Gestión y POS</h3>
+            <p class="service-card__desc">
+              Plataformas administrativas para clínicas, comercios y pymes que necesitan control total sobre ventas, citas, inventario y facturación.
+            </p>
+            <ul class="service-card__list">
+              <li>Control de caja, turnos, kardex e inventarios</li>
+              <li>Facturación electrónica integrada con SUNAT</li>
+              <li>Historiales clínicos, agendas y reportes ejecutivos</li>
+            </ul>
+          </article>
+
+          <!-- Servicio 3 -->
+          <article class="service-card spotlight-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Plugins WordPress / Backend PHP</h3>
+            <p class="service-card__desc">
+              Extensión profesional de WordPress con lógica empresarial propia en PHP 8.x y tablas personalizadas, evitando depender de decenas de plugins lentos.
+            </p>
+            <ul class="service-card__list">
+              <li>Plugins a medida (ATS, intranets, portales de clientes)</li>
+              <li>Generación automática de contratos y reportes PDF</li>
+              <li>Gestión avanzada de usuarios, permisos y APIs REST</li>
+            </ul>
+          </article>
+
+          <!-- Servicio 4 -->
+          <article class="service-card spotlight-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Seguridad y Optimización Web</h3>
+            <p class="service-card__desc">
+              Protección proactiva de aplicaciones y servidores en producción para prevenir accesos no autorizados, pérdida de información y caídas operativas.
+            </p>
+            <ul class="service-card__list">
+              <li>Hardening de servidores Linux / VPS y SSL/TLS</li>
+              <li>Mitigación de vulnerabilidades OWASP y control RBAC/RLS</li>
+              <li>Optimización de tiempos de carga y respaldos automatizados</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4.B METODOLOGÍA DE TRABAJO (4 ETAPAS) & GARANTÍAS DE INGENIERÍA
+         ==================================================================== -->
+    <section id="proceso" class="section section--alt">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Metodología &amp; Estándar</span>
+          <h2 class="section-title">Un proceso claro de principio a puesta en marcha</h2>
+          <p class="section-subtitle">
+            Sin cajas negras ni improvisaciones: sabes exactamente qué se construye, cómo se protege y cuándo entra en operación.
+          </p>
+        </div>
+
+        <div class="process-grid" data-stagger-group>
+          <article class="process-card spotlight-card reveal">
+            <span class="process-card__step">ETAPA 01</span>
+            <h3 class="process-card__title">Diagnóstico &amp; Alcance</h3>
+            <p class="process-card__desc">
+              Analizamos tu operación actual, cuellos de botella y reglas de negocio para definir requerimientos, plazos y entregables claros.
+            </p>
+          </article>
+
+          <article class="process-card spotlight-card reveal">
+            <span class="process-card__step">ETAPA 02</span>
+            <h3 class="process-card__title">Arquitectura &amp; UI</h3>
+            <p class="process-card__desc">
+              Diseño el modelo de base de datos relacional, niveles de acceso por rol y una interfaz rápida y fácil de operar para tu equipo.
+            </p>
+          </article>
+
+          <article class="process-card spotlight-card reveal">
+            <span class="process-card__step">ETAPA 03</span>
+            <h3 class="process-card__title">Desarrollo &amp; Seguridad</h3>
+            <p class="process-card__desc">
+              Construcción modular con código limpio, validaciones de seguridad OWASP, protección de datos sensibles y pruebas con casos reales.
+            </p>
+          </article>
+
+          <article class="process-card spotlight-card reveal">
+            <span class="process-card__step">ETAPA 04</span>
+            <h3 class="process-card__title">Despliegue &amp; Soporte</h3>
+            <p class="process-card__desc">
+              Puesta en producción sobre servidor configurado con SSL y respaldos, capacitación práctica a tus usuarios y acompañamiento continuo.
+            </p>
+          </article>
+        </div>
+
+        <!-- Garantías Técnicas en Todo Proyecto -->
+        <div class="guarantees-bar reveal">
+          <div class="guarantee-item">
+            <span class="guarantee-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </span>
+            <div>
+              <span class="guarantee-item__title">Control de Roles (RBAC / RLS)</span>
+              <span class="guarantee-item__desc">Cada usuario accede únicamente a lo que su cargo autoriza.</span>
+            </div>
+          </div>
+
+          <div class="guarantee-item">
+            <span class="guarantee-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+              </svg>
+            </span>
+            <div>
+              <span class="guarantee-item__title">Código Limpio y Mantenible</span>
+              <span class="guarantee-item__desc">Arquitectura modular lista para crecer sin rehacer desde cero.</span>
+            </div>
+          </div>
+
+          <div class="guarantee-item">
+            <span class="guarantee-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
+              </svg>
+            </span>
+            <div>
+              <span class="guarantee-item__title">Respaldos &amp; Servidor Seguro</span>
+              <span class="guarantee-item__desc">Cifrado SSL/TLS, buenas prácticas de red y copias de seguridad.</span>
+            </div>
+          </div>
+
+          <div class="guarantee-item">
+            <span class="guarantee-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </span>
+            <div>
+              <span class="guarantee-item__title">Propiedad y Transparencia</span>
+              <span class="guarantee-item__desc">Documentación clara y autonomía real sobre tu plataforma y datos.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. STACK TÉCNICO Y PERFIL (SOBRE MÍ)
+         ==================================================================== -->
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Perfil &amp; Stack Técnico</span>
+          <h2 class="section-title">Ingeniería de Sistemas con mentalidad de seguridad</h2>
+          <p class="section-subtitle">
+            Combino desarrollo full-stack pragmático con buenas prácticas de ciberseguridad para entregar software confiable a largo plazo.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Tarjeta de Perfil con Identidad Visual 3D -->
+          <div class="profile-card spotlight-card reveal" data-reveal="left">
+            <div class="profile-brand-banner">
+              <img
+                src="assets/img/logo-3d-cesar-chauca.jpg"
+                alt="Logo 3D César Chauca — Ingeniería de Sistemas Computacionales, Full-Stack y Ciberseguridad"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="profile-card__header">
+              <!-- FOTO PERSONAL OPCIONAL: Si deseas mostrar tu foto junto a tu nombre, descomenta este bloque:
+              <div class="profile-avatar">
+                <img src="assets/img/perfil.webp" alt="César Andrey Chauca Silva" loading="lazy" />
+              </div>
+              -->
+              <div>
+                <h3 class="profile-card__name">César Andrey Chauca Silva</h3>
+                <p class="profile-card__role">Ingeniero de Sistemas Computacionales · Full-Stack &amp; Ciberseguridad</p>
+                <p class="profile-card__location">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <span>Nuevo Chimbote, Perú (Disponible en remoto)</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="profile-card__bio">
+              <p>
+                Soy <strong>Ingeniero de Sistemas</strong> enfocado en construir herramientas digitales que resuelvan problemas operativos reales: menos fricción manual, mayor velocidad de atención y control exacto de la información.
+              </p>
+              <p>
+                Cada proyecto que firmo como <strong>César Chauca</strong> está diseñado bajo tres principios no negociables: <strong>código mantenible</strong> fácil de evolucionar, <strong>rendimiento ligero</strong> sin dependencias innecesarias y <strong>seguridad integrada</strong> desde el modelo de datos hasta el despliegue en servidor.
+              </p>
+            </div>
+
+            <div class="profile-highlights">
+              <div class="profile-highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Egresado de Ing. de Sistemas Computacionales — UPN + Certificación en Arquitectura de Software</span>
+              </div>
+              <div class="profile-highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Diplomado de Alta Especialización en Ciberseguridad y Delitos Informáticos en la Administración Pública (384 h)</span>
+              </div>
+              <div class="profile-highlight">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Sistemas activos en RR.HH. (Enroll), Salud (Yucedent) y Gestión Comercial (Sidecom)</span>
+              </div>
+            </div>
+
+            <div class="profile-card__actions">
+              <a
+                href="assets/docs/cv-cesar-chauca.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary btn--sm"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+                </svg>
+                <span>Descargar CV Ejecutivo (PDF)</span>
+              </a>
+              <a
+                href="assets/docs/cv-ejecutivo.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--sm"
+              >
+                <span>Ver CV Web</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Stack Técnico por Categorías -->
+          <div class="stack-groups" data-stagger-group>
+            <div class="stack-group spotlight-card reveal" data-reveal="right">
+              <div class="stack-group__header">
+                <span class="stack-group__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2" />
+                  </svg>
+                </span>
+                <h3 class="stack-group__title">Backend &amp; Bases de Datos</h3>
+              </div>
+              <div class="stack-group__tags">
+                <span class="tech-tag tech-tag--accent">PHP 8.x</span>
+                <span class="tech-tag tech-tag--accent">C# (.NET Core)</span>
+                <span class="tech-tag tech-tag--accent">PostgreSQL</span>
+                <span class="tech-tag tech-tag--accent">MySQL</span>
+                <span class="tech-tag">SQL Server</span>
+                <span class="tech-tag">Supabase</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">APIs REST</span>
+                <span class="tech-tag">WordPress Plugin API</span>
+                <span class="tech-tag">FPDF / FPDI</span>
+                <span class="tech-tag">Facturación SUNAT (CPE)</span>
+              </div>
+            </div>
+
+            <div class="stack-group spotlight-card reveal" data-reveal="right">
+              <div class="stack-group__header">
+                <span class="stack-group__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+                  </svg>
+                </span>
+                <h3 class="stack-group__title">Frontend &amp; Interfaces</h3>
+              </div>
+              <div class="stack-group__tags">
+                <span class="tech-tag tech-tag--accent">JavaScript (ES6+)</span>
+                <span class="tech-tag tech-tag--accent">HTML5 Semántico</span>
+                <span class="tech-tag tech-tag--accent">CSS3 (Grid &amp; Flexbox)</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Angular</span>
+                <span class="tech-tag">Diseño UI/UX Responsive</span>
+                <span class="tech-tag">Accesibilidad Web (WCAG)</span>
+                <span class="tech-tag">Core Web Vitals</span>
+              </div>
+            </div>
+
+            <div class="stack-group spotlight-card reveal" data-reveal="right">
+              <div class="stack-group__header">
+                <span class="stack-group__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </span>
+                <h3 class="stack-group__title">Infraestructura, Redes &amp; Ciberseguridad</h3>
+              </div>
+              <div class="stack-group__tags">
+                <span class="tech-tag tech-tag--accent">Linux / Windows</span>
+                <span class="tech-tag tech-tag--accent">Ethical Hacking &amp; Pentesting</span>
+                <span class="tech-tag tech-tag--accent">Doble Cisco CCNAv7</span>
+                <span class="tech-tag">Seguridad Web (OWASP)</span>
+                <span class="tech-tag">Control de Roles (RBAC &amp; RLS)</span>
+                <span class="tech-tag">VLANs &amp; Seguridad LAN/WLAN</span>
+                <span class="tech-tag">Hardening de Servidores</span>
+                <span class="tech-tag">Nginx / Apache &amp; SSL</span>
+                <span class="tech-tag">Git &amp; GitHub</span>
+                <span class="tech-tag">Scrum Certified (SFC™)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vitrina de Insignias Digitales Oficiales (Credly & Cisco Networking Academy) -->
+        <div class="credly-showcase spotlight-card reveal">
+          <div class="credly-showcase__header">
+            <div>
+              <h3 class="credly-showcase__title">Insignias Digitales Oficiales Verificadas</h3>
+              <p class="credly-showcase__subtitle">
+                Credenciales emitidas por Cisco Networking Academy y validadas públicamente en Credly.
+              </p>
+            </div>
+            <a
+              href="https://www.credly.com/users/cesar-andrey-chauca-silva"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost btn--sm"
+            >
+              <span>Verificar perfil en Credly</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5H3v16h16v-2" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="credly-badges-grid">
+            <!-- Insignia 1: Enlace único Credly de CCNA SRWE -->
+            <a
+              href="https://www.credly.com/badges/4052f3c3-7edc-4a25-b5c4-6030ab5cdfb3/public_url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="credly-badge-item"
+              aria-label="Verificar insignia oficial CCNA: Switching, Routing, and Wireless Essentials en Credly"
+            >
+              <img
+                src="assets/img/badge-ccna-srwe.png"
+                alt="Insignia Cisco CCNA: Switching, Routing, and Wireless Essentials"
+                class="credly-badge-item__img"
+                width="54"
+                height="54"
+                loading="lazy"
+              />
+              <div>
+                <span class="credly-badge-item__name">CCNA: Switching, Routing &amp; Wireless</span>
+                <span class="credly-badge-item__meta">Verificar insignia ↗</span>
+              </div>
+            </a>
+
+            <!-- Insignia 2: Enlace único Credly de CCNA ITN -->
+            <a
+              href="https://www.credly.com/badges/51280048-59a1-4ac0-8735-3e3288bca80b/public_url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="credly-badge-item"
+              aria-label="Verificar insignia oficial CCNA: Introduction to Networks en Credly"
+            >
+              <img
+                src="assets/img/badge-ccna-itn.png"
+                alt="Insignia Cisco CCNA: Introduction to Networks"
+                class="credly-badge-item__img"
+                width="54"
+                height="54"
+                loading="lazy"
+              />
+              <div>
+                <span class="credly-badge-item__name">CCNA: Introduction to Networks</span>
+                <span class="credly-badge-item__meta">Verificar insignia ↗</span>
+              </div>
+            </a>
+
+            <!-- Insignia 3: Enlace único Credly de Learn-A-Thon 2024 -->
+            <a
+              href="https://www.credly.com/badges/626b754e-e6eb-41e3-8aa7-be6c07fa34c1/public_url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="credly-badge-item"
+              aria-label="Verificar insignia oficial Networking Academy Learn-A-Thon 2024 en Credly"
+            >
+              <img
+                src="assets/img/badge-cisco-learnathon.png"
+                alt="Insignia Cisco Networking Academy Learn-A-Thon 2024"
+                class="credly-badge-item__img"
+                width="54"
+                height="54"
+                loading="lazy"
+              />
+              <div>
+                <span class="credly-badge-item__name">Cisco Learn-A-Thon 2024 Award</span>
+                <span class="credly-badge-item__meta">Verificar insignia ↗</span>
+              </div>
+            </a>
+
+            <!-- Insignia 4: Certificado Oficial Local + Registro SCRUMstudy SFC (ID 1055834) -->
+            <a
+              href="assets/docs/certificados/scrum-sfc-1055834.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="credly-badge-item js-view-pdf"
+              data-pdf-title="Scrum Fundamentals Certified (SFC™) — ID: 1055834"
+              data-pdf-issuer="SCRUMstudy — Accreditation Body for Scrum and Agile"
+              data-verify-url="https://www.scrumstudy.com/certification/verify?type=SFC&amp;number=1055834"
+              data-verify-label="Registro SCRUMstudy"
+              aria-label="Abrir certificado oficial Scrum Fundamentals Certified ID 1055834 en PDF"
+            >
+              <span class="credly-badge-item__shield" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                </svg>
+              </span>
+              <div>
+                <span class="credly-badge-item__name">Scrum Fundamentals Certified (SFC™)</span>
+                <span class="credly-badge-item__meta">ID 1055834 · Ver PDF oficial</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Trayectoria Profesional & Certificaciones Verificadas -->
+        <div class="career-grid">
+          <!-- Columna Izquierda: Trayectoria Ejecutiva -->
+          <div>
+            <h3 class="subsection-heading reveal">
+              <span>Trayectoria Profesional</span>
+              <span class="subsection-heading__badge">Experiencia Real</span>
+            </h3>
+
+            <div class="timeline" data-stagger-group>
+              <article class="timeline-item spotlight-card reveal" data-reveal="left">
+                <span class="timeline-item__dot timeline-item__dot--active" aria-hidden="true"></span>
+                <div class="timeline-item__top">
+                  <span class="timeline-item__period">Mar 2026 — Presente</span>
+                  <span class="timeline-item__status">Actual</span>
+                </div>
+                <h4 class="timeline-item__role">Desarrollador de Sistemas Full-Stack</h4>
+                <p class="timeline-item__company">Librería &amp; Distribuidora Sidecom</p>
+                <p class="timeline-item__desc">
+                  Diseño integral del sistema de inventarios, control de stock automatizado, modelado SQL relacional para consultas rápidas de almacén, reportes ejecutivos, alertas críticas y flujo comercial.
+                </p>
+              </article>
+
+              <article class="timeline-item spotlight-card reveal" data-reveal="left">
+                <span class="timeline-item__dot timeline-item__dot--active" aria-hidden="true"></span>
+                <div class="timeline-item__top">
+                  <span class="timeline-item__period">Ago 2024 — Presente</span>
+                  <span class="timeline-item__status">Actual</span>
+                </div>
+                <h4 class="timeline-item__role">Desarrollador Web Full-Stack &amp; Sistemas</h4>
+                <p class="timeline-item__company">Enroll Recruitment (Enroll Global Connection E.I.R.L.)</p>
+                <p class="timeline-item__desc">
+                  Desarrollo continuo de módulos y plugins personalizados en PHP 8.x/MySQL para EnrollRecruitment.com, automatización de contratos PDF, control de roles, optimización de velocidad y despliegue seguro.
+                </p>
+              </article>
+
+              <article class="timeline-item spotlight-card reveal" data-reveal="left">
+                <span class="timeline-item__dot" aria-hidden="true"></span>
+                <div class="timeline-item__top">
+                  <span class="timeline-item__period">2019 — 2026</span>
+                </div>
+                <h4 class="timeline-item__role">Operaciones Críticas, Auditoría &amp; Soporte TI</h4>
+                <p class="timeline-item__company">ODPE Santa (ONPE) · Jurado Nacional de Elecciones (JNE) · Info Perú</p>
+                <p class="timeline-item__desc">
+                  Responsable de Centro de Acopio (ONPE 2026) y Fiscalizador en 3 procesos electorales (JNE), garantizando custodia documental y cumplimiento normativo bajo presión; más soporte preventivo/correctivo de infraestructura TI (Info Perú).
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Formación y Certificaciones Verificadas -->
+          <div>
+            <h3 class="subsection-heading reveal">
+              <span>Formación &amp; Certificaciones</span>
+              <span class="subsection-heading__badge">Verificables</span>
+            </h3>
+
+            <div class="credentials-list" data-stagger-group>
+              <!-- 1. Ingeniería UPN + Certificación en Desarrollo de Aplicaciones -->
+              <article class="credential-card spotlight-card reveal" data-reveal="right">
+                <span class="credential-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                  </svg>
+                </span>
+                <div class="credential-card__body">
+                  <h4 class="credential-card__title">Ing. de Sistemas Computacionales (Egresado) &amp; Desarrollador de Aplicaciones Tecnológicas</h4>
+                  <p class="credential-card__issuer">Universidad Privada del Norte (UPN) · Arquitectura de Software &amp; Soluciones Web Distribuidas</p>
+                  <div class="credential-card__meta">
+                    <span class="credential-badge">✓ Folio Egreso: 8168672</span>
+                    <span class="tech-tag">QR Cert: PRICMPTJPLI</span>
+                    <a
+                      href="https://solicitudes.upn.edu.pe/verificar/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="credential-verify-link"
+                    >
+                      Portal UPN ↗
+                    </a>
+                  </div>
+                  <div class="credential-docs">
+                    <a
+                      href="assets/docs/certificados/upn-constancia-egreso-8168672.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Constancia de Egreso — Ing. de Sistemas Computacionales (Folio 8168672)"
+                      data-pdf-issuer="Universidad Privada del Norte (UPN)"
+                      data-verify-url="https://solicitudes.upn.edu.pe/verificar/"
+                      data-verify-label="Verificar Folio en UPN"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Constancia Egreso (PDF)</span>
+                    </a>
+                    <a
+                      href="assets/docs/certificados/upn-desarrollador-aplicaciones.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Certificación: Desarrollador de Aplicaciones Tecnológicas (QR PRICMPTJPLI)"
+                      data-pdf-issuer="Universidad Privada del Norte — Facultad de Ingeniería"
+                      data-verify-url="https://solicitudes.upn.edu.pe/verificar/"
+                      data-verify-label="Portal UPN"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Cert. Aplicaciones (PDF)</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 2. Diplomado Ciberseguridad 384h (Nombre Oficial Completo) + Cisco Ethical Hacking -->
+              <article class="credential-card spotlight-card reveal" data-reveal="right">
+                <span class="credential-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </span>
+                <div class="credential-card__body">
+                  <h4 class="credential-card__title">Diplomado de Alta Especialización en Ciberseguridad y Delitos Informáticos en la Administración Pública</h4>
+                  <p class="credential-card__issuer">Escuela Nacional de Políticas Públicas (ENPP, 2026 · 384 horas académicas) + Ruta Ethical Hacking &amp; Pentesting (Cisco, 2025–2026)</p>
+                  <div class="credential-card__meta">
+                    <span class="credential-badge">✓ 384 Horas Académicas</span>
+                    <span class="tech-tag">Ethical Hacking &amp; Análisis de Vulnerabilidades</span>
+                  </div>
+                  <div class="credential-docs">
+                    <a
+                      href="assets/docs/certificados/diplomado-ciberseguridad-enpp-384h.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Diplomado de Alta Especialización en Ciberseguridad y Delitos Informáticos en la Administración Pública (384 h)"
+                      data-pdf-issuer="Escuela Nacional de Políticas Públicas (ENPP)"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Constancia Diplomado 384h (PDF)</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 3. Doble CCNAv7 + 2 Cartas de Mérito CEO Cisco (Certificados + Cartas de Mérito en PDF) -->
+              <article class="credential-card spotlight-card reveal" data-reveal="right">
+                <span class="credential-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2" />
+                  </svg>
+                </span>
+                <div class="credential-card__body">
+                  <h4 class="credential-card__title">Doble Certificación Cisco CCNAv7 (ITN + Switching, Routing &amp; Wireless Essentials)</h4>
+                  <p class="credential-card__issuer">Cisco Networking Academy · Dic 2023 &amp; Jul 2024 · VLANs, STP, Seguridad LAN/WLAN e IPv6</p>
+                  <div class="credential-card__meta">
+                    <span class="credential-badge">✓ 2x Carta de Mérito CEO Cisco</span>
+                    <a
+                      href="https://www.credly.com/badges/51280048-59a1-4ac0-8735-3e3288bca80b/public_url"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="credential-verify-link"
+                    >
+                      Credly ITN ↗
+                    </a>
+                    <a
+                      href="https://www.credly.com/badges/4052f3c3-7edc-4a25-b5c4-6030ab5cdfb3/public_url"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="credential-verify-link"
+                    >
+                      Credly SRWE ↗
+                    </a>
+                  </div>
+                  <div class="credential-docs">
+                    <a
+                      href="assets/docs/certificados/ccna-1-itn-certificado.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Certificado Oficial CCNA: Introduction to Networks"
+                      data-pdf-issuer="Cisco Networking Academy · Con Código QR Oficial"
+                      data-verify-url="https://www.credly.com/badges/51280048-59a1-4ac0-8735-3e3288bca80b/public_url"
+                      data-verify-label="Verificar en Credly"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Certificado CCNA 1</span>
+                    </a>
+                    <a
+                      href="assets/docs/certificados/ccna-1-carta-merito-ceo.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill pdf-pill--merit js-view-pdf"
+                      data-pdf-title="Carta de Mérito CCNA 1 — Firmada por Chuck Robbins (CEO de Cisco)"
+                      data-pdf-issuer="Cisco Networking Academy · Excelencia Académica"
+                      data-verify-url="https://www.credly.com/badges/51280048-59a1-4ac0-8735-3e3288bca80b/public_url"
+                      data-verify-label="Verificar en Credly"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                      <span>Carta de Mérito CCNA 1</span>
+                    </a>
+                    <a
+                      href="assets/docs/certificados/ccna-2-srwe-certificado.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Certificado Oficial CCNA: Switching, Routing, and Wireless Essentials"
+                      data-pdf-issuer="Cisco Networking Academy · Con Código QR Oficial"
+                      data-verify-url="https://www.credly.com/badges/4052f3c3-7edc-4a25-b5c4-6030ab5cdfb3/public_url"
+                      data-verify-label="Verificar en Credly"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Certificado CCNA 2</span>
+                    </a>
+                    <a
+                      href="assets/docs/certificados/ccna-2-carta-merito-ceo.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill pdf-pill--merit js-view-pdf"
+                      data-pdf-title="Carta de Mérito CCNA 2 (SRWE) — Firmada por Chuck Robbins (CEO de Cisco)"
+                      data-pdf-issuer="Cisco Networking Academy · Excelencia Académica"
+                      data-verify-url="https://www.credly.com/badges/4052f3c3-7edc-4a25-b5c4-6030ab5cdfb3/public_url"
+                      data-verify-label="Verificar en Credly"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                      <span>Carta de Mérito CCNA 2</span>
+                    </a>
+                    <a
+                      href="assets/docs/certificados/cisco-learn-a-thon-2024.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Premio Internacional Cisco Learn-A-Thon 2024"
+                      data-pdf-issuer="Cisco Networking Academy"
+                      data-verify-url="https://www.credly.com/badges/626b754e-e6eb-41e3-8aa7-be6c07fa34c1/public_url"
+                      data-verify-label="Verificar en Credly"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Premio Learn-A-Thon (PDF)</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 4. SCRUMstudy SFC Internacional -->
+              <article class="credential-card spotlight-card reveal" data-reveal="right">
+                <span class="credential-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                  </svg>
+                </span>
+                <div class="credential-card__body">
+                  <h4 class="credential-card__title">Scrum Fundamentals Certified (SFC™)</h4>
+                  <p class="credential-card__issuer">SCRUMstudy — Accreditation Body for Scrum and Agile · Nov 2024</p>
+                  <div class="credential-card__meta">
+                    <span class="credential-badge">✓ Credential ID: 1055834</span>
+                    <a
+                      href="https://www.scrumstudy.com/certification/verify?type=SFC&amp;number=1055834"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="credential-verify-link"
+                    >
+                      Registro SCRUMstudy ↗
+                    </a>
+                  </div>
+                  <div class="credential-docs">
+                    <a
+                      href="assets/docs/certificados/scrum-sfc-1055834.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Scrum Fundamentals Certified (SFC™) — Credential ID: 1055834"
+                      data-pdf-issuer="SCRUMstudy — Accreditation Body for Scrum and Agile"
+                      data-verify-url="https://www.scrumstudy.com/certification/verify?type=SFC&amp;number=1055834"
+                      data-verify-label="Registro SCRUMstudy"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Certificado SFC™ (PDF)</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 5. Pasantía Internacional Colombia + Big Data Analyst + Inglés A2 -->
+              <article class="credential-card spotlight-card reveal" data-reveal="right">
+                <span class="credential-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9" />
+                  </svg>
+                </span>
+                <div class="credential-card__body">
+                  <h4 class="credential-card__title">Pasantía Internacional en Ingeniería (Colombia) · Big Data Analyst &amp; Inglés A2</h4>
+                  <p class="credential-card__issuer">Universidad de La Sabana (Chía, Colombia, Oct 2024) · Certificación Big Data Analyst (UPN, 2025) · Inglés A2 MCER (UPN WeTALK)</p>
+                  <div class="credential-card__meta">
+                    <span class="credential-badge">✓ Inglés Folio: 8192390</span>
+                    <span class="tech-tag">Big Data QR: 68C44CEA39</span>
+                  </div>
+                  <div class="credential-docs">
+                    <a
+                      href="assets/docs/certificados/universidad-la-sabana-colombia.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Pasantía Académica: Innovación y Tecnología para un Futuro Sostenible en la Ingeniería"
+                      data-pdf-issuer="Universidad de La Sabana — Facultad de Ingeniería (Chía, Colombia)"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Cert. U. La Sabana (PDF)</span>
+                    </a>
+                    <a
+                      href="assets/docs/certificados/upn-big-data-analyst.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Certificación por Competencias: Big Data Analyst (QR 68C44CEA39)"
+                      data-pdf-issuer="Universidad Privada del Norte — Facultad de Ingeniería"
+                      data-verify-url="https://solicitudes.upn.edu.pe/verificar/"
+                      data-verify-label="Portal UPN"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Big Data Analyst (PDF)</span>
+                    </a>
+                    <a
+                      href="assets/docs/certificados/upn-ingles-a2-8192390.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="pdf-pill js-view-pdf"
+                      data-pdf-title="Certificado de Idiomas — Inglés Nivel A2 MCER (Folio 8192390)"
+                      data-pdf-issuer="Universidad Privada del Norte / WeTALK"
+                      data-verify-url="https://solicitudes.upn.edu.pe/verificar/"
+                      data-verify-label="Verificar Folio en UPN"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                      <span>Inglés A2 (PDF)</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. CONTACTO DIRECTO Y FORMULARIO
+         ==================================================================== -->
+    <section id="contacto" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contacto Directo</span>
+          <h2 class="section-title">¿Listo para construir o escalar tu sistema?</h2>
+          <p class="section-subtitle">
+            Cuéntame sobre el proyecto, sistema de gestión o requerimiento técnico de tu empresa y evaluemos la mejor solución.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Canales Directos -->
+          <div class="contact-channels" data-stagger-group>
+            <!-- WHATSAPP DIRECTO -->
+            <a
+              href="https://wa.me/51923616591?text=Hola%20C%C3%A9sar%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-card spotlight-card reveal"
+              data-reveal="left"
+              aria-label="Escribir por WhatsApp a César Chauca"
+            >
+              <div class="channel-card__left">
+                <span class="channel-card__icon channel-card__icon--whatsapp" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 21l1.65-3.8a9 9 0 113.4 2.9L3 21" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 10a.5.5 0 001 0V9a.5.5 0 00-1 0v1zm0 0a5 5 0 005 5h1a.5.5 0 000-1h-1a.5.5 0 000 1" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="channel-card__label">Respuesta rápida · WhatsApp</span>
+                  <span class="channel-card__value">+51 923 616 591</span>
+                </div>
+              </div>
+              <span class="channel-card__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <!-- CORREO ELECTRÓNICO CON BOTÓN COPIAR EN 1 CLIC -->
+            <div class="channel-card--with-action spotlight-card reveal" data-reveal="left">
+              <a
+                href="mailto:chaucacesar1@gmail.com"
+                class="channel-card__main-link"
+                aria-label="Enviar correo electrónico a César Chauca"
+              >
+                <span class="channel-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="channel-card__label">Correo Profesional</span>
+                  <span class="channel-card__value">chaucacesar1@gmail.com</span>
+                </div>
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copy-email-btn"
+                data-copy="chaucacesar1@gmail.com"
+                aria-label="Copiar dirección de correo chaucacesar1@gmail.com"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                </svg>
+                <span>Copiar</span>
+              </button>
+            </div>
+
+            <!-- LINKEDIN -->
+            <a
+              href="https://www.linkedin.com/in/cesar-andrey-chauca-silva"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-card spotlight-card reveal"
+              data-reveal="left"
+              aria-label="Visitar perfil de LinkedIn de César Chauca"
+            >
+              <div class="channel-card__left">
+                <span class="channel-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="channel-card__label">Red Profesional · LinkedIn</span>
+                  <span class="channel-card__value">linkedin.com/in/cesar-andrey-chauca-silva</span>
+                </div>
+              </div>
+              <span class="channel-card__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <!-- GITHUB -->
+            <a
+              href="https://github.com/CesarChauca"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-card spotlight-card reveal"
+              data-reveal="left"
+              aria-label="Visitar repositorios en GitHub de César Chauca"
+            >
+              <div class="channel-card__left">
+                <span class="channel-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="channel-card__label">Código &amp; Proyectos · GitHub</span>
+                  <span class="channel-card__value">github.com/CesarChauca</span>
+                </div>
+              </div>
+              <span class="channel-card__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <!-- CREDLY (INSIGNIAS OFICIALES VERIFICADAS) -->
+            <a
+              href="https://www.credly.com/users/cesar-andrey-chauca-silva"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-card spotlight-card reveal"
+              data-reveal="left"
+              aria-label="Verificar insignias digitales oficiales en Credly"
+            >
+              <div class="channel-card__left">
+                <span class="channel-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="channel-card__label">Insignias Verificadas · Credly</span>
+                  <span class="channel-card__value">credly.com/users/cesar-andrey-chauca-silva</span>
+                </div>
+              </div>
+              <span class="channel-card__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <!-- Formulario listo para Web3Forms o Formspree -->
+          <div class="contact-form-card spotlight-card reveal" data-reveal="right">
+            <!--
+              CONFIGURACIÓN DEL FORMULARIO:
+              Opción A (Web3Forms): Reemplaza value="TU_ACCESS_KEY_AQUI" por tu clave gratuita de https://web3forms.com
+              Opción B (Formspree): Cambia action="https://formspree.io/f/TU_FORM_ID" y elimina el input access_key.
+            -->
+            <form
+              id="contact-form"
+              class="contact-form"
+              action="https://api.web3forms.com/submit"
+              method="POST"
+            >
+              <input type="hidden" name="access_key" value="TU_ACCESS_KEY_AQUI" />
+              <input type="hidden" name="subject" value="Nuevo mensaje desde el Portafolio — César Chauca" />
+              <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label">Nombre o Empresa</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-control"
+                    placeholder="Ej. Roberto Gómez / Clínica Norte"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">Correo Electrónico</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="correo@empresa.com"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="project-type" class="form-label">Tipo de Solución</label>
+                <select id="project-type" name="project_type" class="form-control" required>
+                  <option value="Desarrollo Web a Medida">Desarrollo Web a Medida</option>
+                  <option value="Sistema de Gestión / POS / SUNAT">Sistema de Gestión / POS / SUNAT</option>
+                  <option value="Plugin WordPress / Backend PHP">Plugin WordPress / Backend PHP</option>
+                  <option value="Seguridad y Optimización Web">Seguridad y Optimización Web</option>
+                  <option value="Consultoría / Otro requerimiento">Consultoría / Otro requerimiento</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Detalles del Proyecto</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-control"
+                  placeholder="Describe brevemente qué proceso deseas implementar, automatizar o asegurar..."
+                  required
+                ></textarea>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <button type="submit" id="form-submit-btn" class="btn btn--primary btn--full">
+                <span>Enviar solicitud</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </button>
+
+              <p class="form-note">
+                Respuesta habitual en menos de 24 horas hábiles · Confidencialidad garantizada.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <a href="#inicio" class="navbar__brand">
+            <span class="navbar__logo-mark" aria-hidden="true">
+              <img src="assets/img/icono-3d-cc.jpg" alt="" class="navbar__logo-img" width="38" height="38" loading="lazy" />
+            </span>
+            <span>César Chauca</span>
+          </a>
+          <p class="footer__brand-desc">
+            Ingeniero de Sistemas · Desarrollador Full-Stack &amp; Ciberseguridad · Nuevo Chimbote, Perú
+          </p>
+        </div>
+
+        <!-- Enlaces Rápidos a Redes en Footer -->
+        <div class="footer__socials" aria-label="Redes profesionales y contacto">
+          <a
+            href="https://wa.me/51923616591?text=Hola%20C%C3%A9sar%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 21l1.65-3.8a9 9 0 113.4 2.9L3 21" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 10a.5.5 0 001 0V9a.5.5 0 00-1 0v1zm0 0a5 5 0 005 5h1a.5.5 0 000-1h-1a.5.5 0 000 1" />
+            </svg>
+          </a>
+          <a
+            href="mailto:chaucacesar1@gmail.com"
+            class="social-btn"
+            aria-label="Correo electrónico"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </a>
+          <a
+            href="https://github.com/CesarChauca"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="GitHub"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+            </svg>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/cesar-andrey-chauca-silva"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+          <a
+            href="https://www.credly.com/users/cesar-andrey-chauca-silva"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="Insignias Verificadas en Credly"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="current-year">2026</span> César Andrey Chauca Silva. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       BOTÓN FLOTANTE DISCRETO DE WHATSAPP Y TOAST DE NOTIFICACIÓN
+       ====================================================================== -->
+  <a
+    href="https://wa.me/51923616591?text=Hola%20C%C3%A9sar%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20consultar%20sobre%20un%20proyecto."
+    target="_blank"
+    rel="noopener noreferrer"
+    id="whatsapp-float"
+    class="whatsapp-float"
+    aria-label="Contactar por WhatsApp directo"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3 21l1.65-3.8a9 9 0 113.4 2.9L3 21" />
+      <path stroke-linecap="round" stroke-linejoin="round" d="M9 10a.5.5 0 001 0V9a.5.5 0 00-1 0v1zm0 0a5 5 0 005 5h1a.5.5 0 000-1h-1a.5.5 0 000 1" />
+    </svg>
+    <span class="whatsapp-float__label">WhatsApp directo</span>
+  </a>
+
+  <div id="toast-notification" class="toast" role="status" aria-live="polite">
+    <span class="toast__icon" aria-hidden="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+    </span>
+    <span id="toast-message">Correo copiado al portapapeles</span>
+  </div>
+
+  <!-- ======================================================================
+       MODAL INTERACTIVO DE CASO DE ESTUDIO
+       ====================================================================== -->
+  <div
+    id="case-modal-backdrop"
+    class="modal-backdrop"
+    aria-hidden="true"
+  >
+    <div
+      id="case-modal-content"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-project-title"
+    ></div>
+  </div>
+
+  <!-- ======================================================================
+       VISOR MODAL INTERACTIVO DE CERTIFICADOS Y CARTAS DE MÉRITO (PDF)
+       ====================================================================== -->
+  <div
+    id="pdf-modal-backdrop"
+    class="modal-backdrop"
+    aria-hidden="true"
+  >
+    <div
+      id="pdf-modal-content"
+      class="modal modal--pdf"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-pdf-title"
+    ></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Ejecutivo — César Andrey Chauca Silva | Ingeniero de Sistemas</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap"
+    rel="stylesheet"
+  />
+  <script defer src="cv-print.js"></script>
+  <style>
+    :root {
+      --ink-primary: #0F172A;
+      --ink-secondary: #334155;
+      --ink-muted: #475569;
+      --accent: #0284C7;
+      --border: #CBD5E1;
+      --surface-soft: #F8FAFC;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #0B1120;
+      color: var(--ink-primary);
+      line-height: 1.31;
+      -webkit-font-smoothing: antialiased;
+      padding: 2rem 1rem 3rem;
+    }
+
+    /* Barra superior en pantalla (oculta al exportar a PDF) */
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      background-color: #111827;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 10px;
+      color: #F8FAFC;
+    }
+
+    .toolbar__info {
+      font-size: 0.82rem;
+      color: #CBD5E1;
+    }
+
+    .toolbar__actions {
+      display: flex;
+      gap: 0.6rem;
+    }
+
+    .toolbar__btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .toolbar__btn--primary {
+      background-color: #38BDF8;
+      color: #07111F;
+    }
+
+    .toolbar__btn--secondary {
+      background-color: #1E293B;
+      color: #F8FAFC;
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+
+    /* Hoja A4 Ejecutiva ATS-Friendly */
+    .sheet {
+      width: 100%;
+      max-width: 210mm;
+      margin: 0 auto;
+      background-color: #FFFFFF;
+      padding: 13mm 15mm;
+      border-radius: 6px;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Encabezado */
+    .cv-header {
+      border-bottom: 2px solid var(--ink-primary);
+      padding-bottom: 0.52rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .cv-name {
+      font-size: 1.42rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      text-transform: uppercase;
+    }
+
+    .cv-headline {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 0.1rem;
+    }
+
+    .cv-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.85rem;
+      margin-top: 0.35rem;
+      font-size: 0.73rem;
+      color: var(--ink-secondary);
+    }
+
+    .cv-contact a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+    }
+
+    .cv-contact a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Secciones */
+    .cv-section {
+      margin-bottom: 0.46rem;
+    }
+
+    .cv-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-section__title {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.16rem;
+      margin-bottom: 0.38rem;
+    }
+
+    .cv-summary {
+      font-size: 0.75rem;
+      color: var(--ink-secondary);
+      text-align: justify;
+    }
+
+    /* Experiencia */
+    .exp-item {
+      margin-bottom: 0.36rem;
+    }
+
+    .exp-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .exp-role {
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .exp-company {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .exp-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .exp-list {
+      margin-top: 0.15rem;
+      padding-left: 0.95rem;
+      font-size: 0.735rem;
+      color: var(--ink-secondary);
+    }
+
+    .exp-list li {
+      margin-bottom: 0.09rem;
+    }
+
+    /* Habilidades en Grid Compacto ATS */
+    .skills-table {
+      display: grid;
+      gap: 0.2rem;
+      font-size: 0.735rem;
+      color: var(--ink-secondary);
+    }
+
+    .skills-row strong {
+      color: var(--ink-primary);
+      font-weight: 700;
+    }
+
+    /* Educación y Certificaciones */
+    .edu-grid {
+      display: grid;
+      gap: 0.18rem;
+      font-size: 0.72rem;
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .edu-title {
+      color: var(--ink-primary);
+      font-weight: 700;
+    }
+
+    .edu-meta {
+      color: var(--ink-secondary);
+    }
+
+    .edu-folio {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 7.2mm 11mm;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .sheet {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <span class="toolbar__info">
+      CV Ejecutivo ATS (1 página · Sin datos sensibles expuestos como DNI o dirección exacta)
+    </span>
+    <div class="toolbar__actions">
+      <a href="../../index.html" class="toolbar__btn toolbar__btn--secondary">← Volver al Portafolio</a>
+      <a href="cv-cesar-chauca.pdf" download class="toolbar__btn toolbar__btn--secondary">Descargar PDF</a>
+      <button type="button" id="btn-print-cv" class="toolbar__btn toolbar__btn--primary">
+        Imprimir / Guardar PDF
+      </button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <!-- ENCABEZADO -->
+    <header class="cv-header">
+      <h1 class="cv-name">César Andrey Chauca Silva</h1>
+      <p class="cv-headline">
+        Ingeniero de Sistemas Computacionales | Desarrollador Full-Stack &amp; Ciberseguridad
+      </p>
+      <div class="cv-contact">
+        <span>Nuevo Chimbote, Perú (Remoto / Presencial)</span>
+        <span>•</span>
+        <a href="tel:+51923616591">+51 923 616 591</a>
+        <span>•</span>
+        <a href="mailto:chaucacesar1@gmail.com">chaucacesar1@gmail.com</a>
+        <span>•</span>
+        <a href="https://www.linkedin.com/in/cesar-andrey-chauca-silva">linkedin.com/in/cesar-andrey-chauca-silva</a>
+        <span>•</span>
+        <a href="https://github.com/CesarChauca">github.com/CesarChauca</a>
+        <span>•</span>
+        <a href="https://www.credly.com/users/cesar-andrey-chauca-silva">credly.com/users/cesar-andrey-chauca-silva</a>
+      </div>
+    </header>
+
+    <!-- PERFIL PROFESIONAL -->
+    <section class="cv-section">
+      <h2 class="cv-section__title">Perfil Profesional</h2>
+      <p class="cv-summary">
+        Egresado de Ingeniería de Sistemas Computacionales (UPN) especializado en arquitectura, desarrollo y aseguramiento de aplicaciones web full-stack, sistemas empresariales de gestión comercial/clínica y plugins propietarios en producción. Sólido dominio en bases de datos relacionales (PostgreSQL, MySQL, SQL Server), control de accesos por roles (RBAC/RLS), Diplomado de Alta Especialización en Ciberseguridad y Delitos Informáticos en la Administración Pública (384 h), ruta Ethical Hacking y doble certificación Cisco CCNAv7 (2 Cartas de Mérito CEO).
+      </p>
+    </section>
+
+    <!-- EXPERIENCIA PROFESIONAL Y PROYECTOS EN PRODUCCIÓN -->
+    <section class="cv-section">
+      <h2 class="cv-section__title">Experiencia Profesional &amp; Sistemas Implementados</h2>
+
+      <article class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role">
+            Desarrollador de Sistemas Full-Stack — <span class="exp-company">Librería &amp; Distribuidora Sidecom</span>
+          </div>
+          <span class="exp-date">Mar 2026 – Presente</span>
+        </div>
+        <ul class="exp-list">
+          <li>Diseñé y desarrollé un sistema integral de gestión de inventarios, control de stock automatizado, punto de venta (POS) y arqueo de caja.</li>
+          <li>Modelé e implementé la base de datos SQL relacional optimizando los tiempos de consulta, registro y auditoría de mercancía en almacén.</li>
+          <li>Automaticé reportes gerenciales, alertas tempranas de stock crítico para decisiones logísticas e integración con facturación electrónica SUNAT.</li>
+        </ul>
+      </article>
+
+      <article class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role">
+            Desarrollador Web Full-Stack &amp; Sistemas — <span class="exp-company">Enroll Recruitment (Enroll Global Connection E.I.R.L.)</span>
+          </div>
+          <span class="exp-date">Ago 2024 – Presente</span>
+        </div>
+        <ul class="exp-list">
+          <li>Arquitectura y desarrollo continuo de módulos propietarios y plugin ATS a medida en PHP 8.x y MySQL para la plataforma EnrollRecruitment.com.</li>
+          <li>Implementé un motor automatizado de generación de contratos laborales en PDF (FPDF/FPDI) y control estricto de permisos por rol operativo (RBAC).</li>
+          <li>Optimicé el rendimiento frontend/backend logrando mejoras sustanciales en velocidad de carga, escalabilidad y seguridad del servidor en producción.</li>
+        </ul>
+      </article>
+
+      <article class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role">
+            Arquitecto &amp; Desarrollador Full-Stack — <span class="exp-company">Yucedent (Sistema Web de Gestión Odontológica)</span>
+          </div>
+          <span class="exp-date">Proyecto en Producción</span>
+        </div>
+        <ul class="exp-list">
+          <li>Construí desde cero una plataforma clínica full-stack con JavaScript modular (ES6+), HTML5/CSS3 y Supabase (PostgreSQL) sin sobrecarga de frameworks.</li>
+          <li>Desarrollé módulos de historias clínicas, agenda médica, odontograma digital interactivo y políticas Row Level Security (RLS) para resguardo de datos médicos.</li>
+        </ul>
+      </article>
+
+      <article class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role">
+            Operaciones Críticas, Custodia Documental &amp; Soporte TI — <span class="exp-company">ODPE Santa (ONPE) · JNE · Info Perú</span>
+          </div>
+          <span class="exp-date">2019 – 2026</span>
+        </div>
+        <ul class="exp-list">
+          <li><strong>Responsable de Centro de Acopio (ONPE, Abr 2026) y Fiscalizador Electoral (JNE, 3 procesos 2021–2022):</strong> Custodia segura de material oficial, auditoría documental rigurosa, cumplimiento normativo y gestión de incidencias en tiempo real bajo alta presión.</li>
+          <li><strong>Asistente de Soporte Técnico (Info Perú, 2019–2020):</strong> Mantenimiento preventivo/correctivo de hardware, software y sistemas operativos corporativos.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- STACK TÉCNICO -->
+    <section class="cv-section">
+      <h2 class="cv-section__title">Stack Técnico &amp; Herramientas</h2>
+      <div class="skills-table">
+        <p class="skills-row"><strong>Backend &amp; Lenguajes:</strong> PHP 8.x, JavaScript (ES6+), C# (.NET Core), Python, Java, APIs REST, WordPress Plugin API, FPDF / FPDI.</p>
+        <p class="skills-row"><strong>Bases de Datos:</strong> PostgreSQL, MySQL, SQL Server, Supabase (Auth &amp; Row Level Security), Modelado Relacional y Optimización SQL.</p>
+        <p class="skills-row"><strong>Frontend &amp; UI/UX:</strong> HTML5 Semántico, CSS3 Moderno (Grid &amp; Flexbox), React, Angular, Diseño Responsive, Accesibilidad Web (WCAG).</p>
+        <p class="skills-row"><strong>Infraestructura, Redes &amp; Seguridad:</strong> Linux / Windows, Ethical Hacking &amp; Pentesting, Seguridad Web (OWASP, RBAC), Doble Cisco CCNA (VLANs, Routing, Seguridad LAN/WLAN, IPv6), Git, GitHub, Scrum Certified (SFC™).</p>
+      </div>
+    </section>
+
+    <!-- EDUCACIÓN Y CERTIFICACIONES VERIFICABLES -->
+    <section class="cv-section">
+      <h2 class="cv-section__title">Educación &amp; Certificaciones Verificables</h2>
+      <div class="edu-grid">
+        <div class="edu-row">
+          <div>
+            <span class="edu-title">Ing. de Sistemas Computacionales (Egresado) &amp; Desarrollador de Aplicaciones</span> —
+            <span class="edu-meta">UPN</span>
+          </div>
+          <span class="edu-folio">2025-2 · Folio: 8168672</span>
+        </div>
+
+        <div class="edu-row">
+          <div>
+            <span class="edu-title">Diplomado de Alta Especialización en Ciberseguridad y Delitos Informáticos en la Administración Pública (384 h)</span> —
+            <span class="edu-meta">ENPP</span>
+          </div>
+          <span class="edu-folio">2026</span>
+        </div>
+
+        <div class="edu-row">
+          <div>
+            <span class="edu-title">Doble Cisco CCNAv7 (ITN + Switching, Routing &amp; Wireless) + 2 Cartas de Mérito CEO</span> —
+            <span class="edu-meta">Credly</span>
+          </div>
+          <span class="edu-folio">2023 – 2024</span>
+        </div>
+
+        <div class="edu-row">
+          <div>
+            <span class="edu-title">Scrum Fundamentals Certified (SFC™)</span> —
+            <span class="edu-meta">SCRUMstudy (Agile Accreditation Body)</span>
+          </div>
+          <span class="edu-folio">Nov 2024 · ID: 1055834</span>
+        </div>
+
+        <div class="edu-row">
+          <div>
+            <span class="edu-title">Pasantía Internacional (U. de La Sabana, Colombia) · Big Data Analyst &amp; Inglés A2</span> —
+            <span class="edu-meta">UPN</span>
+          </div>
+          <span class="edu-folio">2024 – 2026 · Folio: 8192390</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

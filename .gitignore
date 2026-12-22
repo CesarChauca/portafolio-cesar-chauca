@@ -1,0 +1,14 @@
+# Vercel
+.vercel
+
+# Editor Local
+.vscode/
+
+# Dependencias opcionales
+node_modules/
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
