@@ -1,0 +1,29 @@
+{
+  "name": "César Chauca | Ingeniero de Sistemas · Full-Stack & Ciberseguridad",
+  "short_name": "César Chauca",
+  "description": "Portafolio profesional de César Andrey Chauca Silva — Ingeniería de Sistemas, Desarrollo Full-Stack y Ciberseguridad.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "icons": [
+    {
+      "src": "assets/img/icon-3d.svg?v=3",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-192.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
